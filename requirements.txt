@@ -1,0 +1,11 @@
+numpy
+pandas
+networkx
+matplotlib
+McsPy
+h5py
+scipy
+python-louvain
+umap-learn
+powerlaw
+seaborn
