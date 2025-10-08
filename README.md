@@ -31,8 +31,8 @@ Project/
 ### 1. Clone the Repository
 
 ```sh
-git clone https://github.com/yourusername/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/MeitarTeper/Practikum_project.git
+cd Practikum_project
 ```
 
 ### 2. Create and Activate a Virtual Environment (Recommended)
